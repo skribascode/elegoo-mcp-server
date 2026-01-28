@@ -36,6 +36,18 @@ Features marked ✗ must be controlled via the printer touchscreen.
 
 ## Installation
 
+### Option 1: npx (Recommended)
+
+No installation needed! Just configure Claude Desktop directly.
+
+### Option 2: Global install
+
+```bash
+npm install -g elegoo-mcp-server
+```
+
+### Option 3: From source
+
 ```bash
 git clone https://github.com/skribascode/elegoo-mcp-server.git
 cd elegoo-mcp-server
@@ -50,6 +62,33 @@ Add to your Claude Desktop config file:
 **macOS:** `~/Library/Application Support/Claude/claude_desktop_config.json`
 **Windows:** `%APPDATA%\Claude\claude_desktop_config.json`
 
+### Using npx (recommended)
+
+```json
+{
+  "mcpServers": {
+    "elegoo": {
+      "command": "npx",
+      "args": ["elegoo-mcp-server"]
+    }
+  }
+}
+```
+
+### Using global install
+
+```json
+{
+  "mcpServers": {
+    "elegoo": {
+      "command": "elegoo-mcp-server"
+    }
+  }
+}
+```
+
+### Using local clone
+
 ```json
 {
   "mcpServers": {
@@ -60,8 +99,6 @@ Add to your Claude Desktop config file:
   }
 }
 ```
-
-Replace `/path/to/elegoo-mcp-server` with the actual path where you cloned the repo.
 
 Restart Claude Desktop after saving.
 

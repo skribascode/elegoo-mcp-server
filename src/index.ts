@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 /**
  * Elegoo MCP Server
  *
